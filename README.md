@@ -10,7 +10,7 @@ We combined the 2025 IPL mega-auction catalogue, winning bids from two sources, 
 
 ## Demonstration video
 
-[Watch the project demonstration](VIDEO_URL_HERE)
+[Watch the project demonstration](https://drive.google.com/file/d/11Rc57kdMEy9ntJiltg5G4fx1RCi7vhBq/view?usp=sharing)
 
 The video covers data preparation, exploratory analysis, model evaluation, and a live player lookup in the notebook.
 
