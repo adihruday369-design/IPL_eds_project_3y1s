@@ -1,0 +1,591 @@
+id,set_no,set_code,first,surname,country,dob,role,cap_status,reserve_lakh
+1,1,M,R.,Ashwin,India,17/09/1986,ALL-ROUNDER,Capped,200
+2,1,M,Trent,Boult,New Zealand,22/07/1989,BOWLER,Capped,200
+3,1,M,Pat,Cummins,Australia,08/05/1993,ALL-ROUNDER,Capped,200
+4,1,M,Quinton,De Kock,South Africa,17/12/1992,WICKETKEEPER,Capped,200
+5,1,M,Shikhar,Dhawan,India,05/12/1985,BATSMAN,Capped,200
+6,1,M,Faf,Du Plessis,South Africa,13/07/1984,BATSMAN,Capped,200
+7,1,M,Shreyas,Iyer,India,06/12/1994,BATSMAN,Capped,200
+8,1,M,Kagiso,Rabada,South Africa,25/05/1995,BOWLER,Capped,200
+9,1,M,Mohammad,Shami,India,09/03/1990,BOWLER,Capped,200
+10,1,M,David,Warner,Australia,27/10/1986,BATSMAN,Capped,200
+11,2,BA1,Shimron,Hetmyer,West Indies,26/12/1996,BATSMAN,Capped,150
+12,2,BA1,David,Miller,South Africa,10/06/1989,BATSMAN,Capped,100
+13,2,BA1,Devdutt,Paddikal,India,07/07/2000,BATSMAN,Capped,200
+14,2,BA1,Manish,Pandey,India,10/09/1989,BATSMAN,Capped,100
+15,2,BA1,Suresh,Raina,India,27/11/1986,BATSMAN,Capped,200
+16,2,BA1,Jason,Roy,England,21/07/1990,BATSMAN,Capped,200
+17,2,BA1,Steve,Smith,Australia,02/06/1989,BATSMAN,Capped,200
+18,2,BA1,Robin,Uthappa,India,11/11/1985,BATSMAN,Capped,200
+19,3,AL1,Shakib,Al Hasan,Bangladesh,24/03/1987,ALL-ROUNDER,Capped,200
+20,3,AL1,Dwayne,Bravo,West Indies,07/10/1983,ALL-ROUNDER,Capped,200
+21,3,AL1,Wanindu,Hasaranga,Sri Lanka,29/07/1997,ALL-ROUNDER,Capped,200
+22,3,AL1,Jason,Holder,West Indies,05/11/1991,ALL-ROUNDER,Capped,150
+23,3,AL1,Mitchell,Marsh,Australia,20/10/1991,ALL-ROUNDER,Capped,200
+24,3,AL1,Mohammad,Nabi,Afghanistan,01/01/1985,ALL-ROUNDER,Capped,100
+25,3,AL1,Krunal,Pandya,India,24/03/1991,ALL-ROUNDER,Capped,200
+26,3,AL1,Harshal,Patel,India,23/11/1990,ALL-ROUNDER,Capped,200
+27,3,AL1,Nitish,Rana,India,27/12/1993,ALL-ROUNDER,Capped,100
+28,3,AL1,Washington,Sundar,India,05/10/1999,ALL-ROUNDER,Capped,150
+29,4,WK1,Jonny,Bairstow,England,26/09/1989,WICKETKEEPER,Capped,150
+30,4,WK1,Sam,Billings,England,15/06/1991,WICKETKEEPER,Capped,200
+31,4,WK1,Dinesh,Karthik,India,01/06/1985,WICKETKEEPER,Capped,200
+32,4,WK1,Ishan,Kishan,India,18/07/1998,WICKETKEEPER,Capped,200
+33,4,WK1,Nicholas,Pooran,West Indies,02/10/1995,WICKETKEEPER,Capped,150
+34,4,WK1,Ambati,Rayudu,India,23/09/1985,WICKETKEEPER,Capped,200
+35,4,WK1,Wriddhiman,Saha,India,24/10/1984,WICKETKEEPER,Capped,100
+36,4,WK1,Matthew,Wade,Australia,26/12/1987,WICKETKEEPER,Capped,200
+37,5,FA1,Deepak,Chahar,India,07/08/1992,BOWLER,Capped,200
+38,5,FA1,Lockie,Ferguson,New Zealand,13/06/1991,BOWLER,Capped,200
+39,5,FA1,Josh,Hazlewood,Australia,08/01/1991,BOWLER,Capped,200
+40,5,FA1,Prasidh,Krishna,India,19/02/1996,BOWLER,Capped,100
+41,5,FA1,Bhuvneshwar,Kumar,India,05/02/1990,BOWLER,Capped,200
+42,5,FA1,T.,Natarajan,India,27/05/1991,BOWLER,Capped,100
+43,5,FA1,Mustafizur,Rahman,Bangladesh,06/09/1995,BOWLER,Capped,200
+44,5,FA1,Shardul,Thakur,India,16/10/1991,BOWLER,Capped,200
+45,5,FA1,Mark,Wood,England,11/01/1990,BOWLER,Capped,200
+46,5,FA1,Umesh,Yadav,India,25/10/1987,BOWLER,Capped,200
+47,6,SP1,Yuzvendra,Chahal,India,23/07/1990,BOWLER,Capped,200
+48,6,SP1,Rahul,Chahar,India,04/08/1999,BOWLER,Capped,75
+49,6,SP1,Amit,Mishra,India,24/11/1982,BOWLER,Capped,150
+50,6,SP1,Adil,Rashid,England,17/02/1988,BOWLER,Capped,200
+51,6,SP1,Imran,Tahir,South Africa,27/03/1979,BOWLER,Capped,200
+52,6,SP1,Kuldeep,Yadav,India,14/11/1994,BOWLER,Capped,100
+53,6,SP1,Mujeeb,Zadran,Afghanistan,28/03/2001,BOWLER,Capped,200
+54,6,SP1,Adam,Zampa,Australia,31/12/1992,BOWLER,Capped,200
+55,7,UBA1,Dewald,Brevvis,South Africa,29/04/2003,BATSMAN,Uncapped,20
+56,7,UBA1,Priyam,Garg,India,30/11/2000,BATSMAN,Uncapped,20
+57,7,UBA1,Ashwin,Hebbar,India,15/11/1995,BATSMAN,Uncapped,20
+58,7,UBA1,C.Hari,Nishaanth,India,16/08/1996,BATSMAN,Uncapped,20
+59,7,UBA1,Rajat,Patidar,India,01/06/1993,BATSMAN,Uncapped,20
+60,7,UBA1,Abhinav,Sadarangani,India,16/09/1994,BATSMAN,Uncapped,20
+61,7,UBA1,Anmolpreet,Singh,India,28/03/1998,BATSMAN,Uncapped,20
+62,7,UBA1,Rahul,Tripathi,India,02/03/1991,BATSMAN,Uncapped,40
+63,8,UAL1,Shahbaz,Ahmed,India,11/12/1994,ALL-ROUNDER,Uncapped,30
+64,8,UAL1,Harpreet,Brar,India,16/09/1995,ALL-ROUNDER,Uncapped,20
+65,8,UAL1,Deepak,Hooda,India,19/04/1995,ALL-ROUNDER,Uncapped,40
+66,8,UAL1,Sarfaraz,Khan,India,22/10/1997,ALL-ROUNDER,Uncapped,20
+67,8,UAL1,Shahrukh,Khan,India,27/05/1995,ALL-ROUNDER,Uncapped,40
+68,8,UAL1,Shivam,Mavi,India,26/11/1998,ALL-ROUNDER,Uncapped,40
+69,8,UAL1,Kamlesh,Nagarkoti,India,28/12/1999,ALL-ROUNDER,Uncapped,40
+70,8,UAL1,Riyan,Parag,India,10/11/2001,ALL-ROUNDER,Uncapped,30
+71,8,UAL1,Abhishek,Sharma,India,04/09/2000,ALL-ROUNDER,Uncapped,20
+72,8,UAL1,Rahul,Tewatia,India,20/05/1993,ALL-ROUNDER,Uncapped,40
+73,9,UWK1,Mohammed,Azharuddeen,India,22/03/1994,WICKETKEEPER,Uncapped,20
+74,9,UWK1,K.S.,Bharat,India,03/10/1993,WICKETKEEPER,Uncapped,20
+75,9,UWK1,Sheldon,Jackson,India,27/09/1986,WICKETKEEPER,Uncapped,30
+76,9,UWK1,N.,Jagadeesan,India,24/12/1995,WICKETKEEPER,Uncapped,20
+77,9,UWK1,Anuj,Rawat,India,17/10/1999,WICKETKEEPER,Uncapped,20
+78,9,UWK1,Jitesh,Sharma,India,22/10/1993,WICKETKEEPER,Uncapped,20
+79,9,UWK1,Prabhsimran,Singh,India,10/08/2000,WICKETKEEPER,Uncapped,20
+80,9,UWK1,Vishnu,Solanki,India,15/10/1992,WICKETKEEPER,Uncapped,20
+81,9,UWK1,Vishnu,Vinod,India,02/12/1993,WICKETKEEPER,Uncapped,20
+82,10,UFA1,K.M.,Asif,India,24/07/1993,BOWLER,Uncapped,20
+83,10,UFA1,Akash,Deep,India,15/12/1996,BOWLER,Uncapped,20
+84,10,UFA1,Tushar,Deshpande,India,15/05/1995,BOWLER,Uncapped,20
+85,10,UFA1,Avesh,Khan,India,13/12/1996,BOWLER,Uncapped,20
+86,10,UFA1,Ishan,Porel,India,05/09/1998,BOWLER,Uncapped,20
+87,10,UFA1,Ankit Singh,Rajpoot,India,04/12/1993,BOWLER,Uncapped,20
+88,10,UFA1,Basil,Thampi,India,11/09/1993,BOWLER,Uncapped,30
+89,10,UFA1,Kartik,Tyagi,India,08/11/2000,BOWLER,Uncapped,20
+90,11,USP1,Noor,Ahmad,Afghanistan,03/01/2005,BOWLER,Uncapped,30
+91,11,USP1,Murugan,Ashwin,India,08/09/1990,BOWLER,Uncapped,20
+92,11,USP1,K.C.,Cariappa,India,13/04/1994,BOWLER,Uncapped,20
+93,11,USP1,Shreyas,Gopal,India,04/09/1993,BOWLER,Uncapped,20
+94,11,USP1,Sandeep,Lamicchhane,Nepal,02/08/2000,BOWLER,Associate,40
+95,11,USP1,R.,Sai Kishore,India,06/11/1996,BOWLER,Uncapped,20
+96,11,USP1,Siddharth,Kaul,India,03/07/1998,BOWLER,Uncapped,20
+97,11,USP1,Jagadeesha,Suchith,India,16/01/1994,BOWLER,Uncapped,20
+98,12,BA2,Aaron,Finch,Australia,17/11/1986,BATSMAN,Capped,150
+99,12,BA2,Marcus,Labuschagne,Australia,22/06/1994,BATSMAN,Capped,100
+100,12,BA2,Dawid,Malan,England,03/09/1987,BATSMAN,Capped,150
+101,12,BA2,Aiden,Markram,South Africa,04/10/1994,BATSMAN,Capped,100
+102,12,BA2,Eoin,Morgan,England,10/09/1986,BATSMAN,Capped,150
+103,12,BA2,Cheteshwar,Pujara,India,25/01/1988,BATSMAN,Capped,50
+104,12,BA2,Ajinkya,Rahane,India,06/06/1988,BATSMAN,Capped,100
+105,12,BA2,Mandeep,Singh,India,18/12/1991,BATSMAN,Capped,50
+106,12,BA2,Saurabh,Tiwary,India,30/12/1989,BATSMAN,Capped,50
+107,13,AL2,Dominic,Drakes,West Indies,06/02/1998,ALL-ROUNDER,Capped,75
+108,13,AL2,Shivam,Dube,India,26/06/1993,ALL-ROUNDER,Capped,50
+109,13,AL2,K.,Gowtham,India,20/10/1988,ALL-ROUNDER,Capped,50
+110,13,AL2,Marco,Jansen,South Africa,01/05/2000,ALL-ROUNDER,Capped,50
+111,13,AL2,Chris,Jordan,England,04/10/1988,ALL-ROUNDER,Capped,200
+112,13,AL2,Liam,Livingstone,England,04/08/1993,ALL-ROUNDER,Capped,100
+113,13,AL2,James,Neesham,New Zealand,17/09/1990,ALL-ROUNDER,Capped,150
+114,13,AL2,Vijay,Shankar,India,26/01/1991,ALL-ROUNDER,Capped,50
+115,13,AL2,Odean,Smith,West Indies,01/11/1996,ALL-ROUNDER,Capped,100
+116,13,AL2,Jayant,Yadav,India,22/01/1990,ALL-ROUNDER,Capped,100
+117,14,FA2,Syed Khaleel,Ahmed,India,05/12/1997,BOWLER,Capped,50
+118,14,FA2,Dushmanta,Chameera,Sri Lanka,11/01/1992,BOWLER,Capped,50
+119,14,FA2,Sheldon,Cottrell,West Indies,19/08/1989,BOWLER,Capped,75
+120,14,FA2,Nathan,Coulter-Nile,Australia,11/10/1987,BOWLER,Capped,200
+121,14,FA2,Lungisani,Ngidi,South Africa,29/03/1996,BOWLER,Capped,50
+122,14,FA2,Navdeep,Saini,India,23/11/1992,BOWLER,Capped,75
+123,14,FA2,Chetan,Sakariya,India,28/02/1998,BOWLER,Capped,50
+124,14,FA2,Ishant,Sharma,India,02/09/1988,BOWLER,Capped,150
+125,14,FA2,Sandeep,Sharma,India,18/05/1993,BOWLER,Capped,50
+126,14,FA2,Jaydev,Unadkat,India,18/10/1991,BOWLER,Capped,75
+127,15,SP2,Quais,Ahmad,Afghanistan,15/08/2000,BOWLER,Capped,50
+128,15,SP2,Pravin,Chawla,India,24/12/1988,BOWLER,Capped,100
+129,15,SP2,Mayank,Markande,India,11/11/1997,BOWLER,Capped,50
+130,15,SP2,Shahbaz,Nadeem,India,12/08/1989,BOWLER,Capped,50
+131,15,SP2,Tabraiz,Shamsi,South Africa,18/02/1990,BOWLER,Capped,100
+132,15,SP2,Karn,Sharma,India,23/10/1987,BOWLER,Capped,50
+133,15,SP2,Ish,Sodhi,New Zealand,31/10/1992,BOWLER,Capped,50
+134,15,SP2,Mahesh,Theekshana,Sri Lanka,01/08/2000,BOWLER,Capped,50
+135,16,UBA2,Sachin,Baby,India,18/12/1988,BATSMAN,Uncapped,20
+136,16,UBA2,Ricky,Bhui,India,29/09/1996,BATSMAN,Uncapped,20
+137,16,UBA2,Himanshu,Rana,India,01/10/1998,BATSMAN,Uncapped,20
+138,16,UBA2,Harnoor,Singh,India,30/01/2003,BATSMAN,Uncapped,20
+139,16,UBA2,Himmat,Singh,India,08/11/1996,BATSMAN,Uncapped,20
+140,16,UBA2,Rinku,Singh,India,12/10/1997,BATSMAN,Uncapped,20
+141,16,UBA2,Virat,Singh,India,08/12/1997,BATSMAN,Uncapped,20
+142,16,UBA2,Manan,Vohra,India,18/07/1993,BATSMAN,Uncapped,20
+143,17,UAL2,Raj Angad,Bawa,India,12/11/2002,ALL-ROUNDER,Uncapped,20
+144,17,UAL2,Yash,Dhull,India,11/11/2002,ALL-ROUNDER,Uncapped,20
+145,17,UAL2,Rajvardhan,Hangargekar,India,10/11/2002,ALL-ROUNDER,Uncapped,30
+146,17,UAL2,Mahipal,Lomror,India,16/11/1999,ALL-ROUNDER,Uncapped,40
+147,17,UAL2,Darshan,Nalkande,India,04/10/1998,ALL-ROUNDER,Uncapped,20
+148,17,UAL2,Vicky,Ostwal,India,01/09/2002,ALL-ROUNDER,Uncapped,20
+149,17,UAL2,Ripal,Patel,India,28/09/1995,ALL-ROUNDER,Uncapped,20
+150,17,UAL2,Anukul,Roy,India,30/11/1998,ALL-ROUNDER,Uncapped,20
+151,17,UAL2,N. Tilak,Varma,India,08/11/2002,ALL-ROUNDER,Uncapped,20
+152,17,UAL2,Lalit,Yadav,India,03/01/1997,ALL-ROUNDER,Uncapped,20
+153,17,UAL2,Sanjay,Yadav,India,10/05/1995,ALL-ROUNDER,Uncapped,20
+154,18,UFA2,Yash,Dayal,India,13/12/1997,BOWLER,Uncapped,20
+155,18,UFA2,Arzan,Nagwaswalla,India,17/10/1997,BOWLER,Uncapped,20
+156,18,UFA2,Kuldeep,Sen,India,22/10/1996,BOWLER,Uncapped,20
+157,18,UFA2,Akash,Singh,India,26/04/2002,BOWLER,Uncapped,20
+158,18,UFA2,Simarjeet,Singh,India,17/01/1998,BOWLER,Uncapped,20
+159,18,UFA2,Yash,Thakur,India,28/12/1998,BOWLER,Uncapped,20
+160,18,UFA2,Vasu,Vats,India,08/09/2002,BOWLER,Uncapped,20
+161,18,UFA2,Mujtaba,Yousuf,India,07/06/2002,BOWLER,Uncapped,20
+162,19,BA3,Finn,Allen,New Zealand,22/04/1999,BATSMAN,Capped,50
+163,19,BA3,Devon,Conway,New Zealand,08/07/1991,BATSMAN,Capped,100
+164,19,BA3,Alex,Hales,England,03/01/1989,BATSMAN,Capped,150
+165,19,BA3,Evin,Lewis,West Indies,27/12/1991,BATSMAN,Capped,200
+166,19,BA3,Chris,Lynn,Australia,10/04/1990,BATSMAN,Capped,150
+167,19,BA3,Karun,Nair,India,06/12/1991,BATSMAN,Capped,50
+168,19,BA3,Rovman,Powell,West Indies,23/07/1993,BATSMAN,Capped,75
+169,19,BA3,Rassie,Van Der Dussen,South Africa,07/02/1989,BATSMAN,Capped,100
+170,19,BA3,Najibullah,Zadran,Afghanistan,28/02/1993,BATSMAN,Capped,50
+171,20,AL3,Jofra,Archer,England,01/04/1995,ALL-ROUNDER,Capped,200
+172,20,AL3,Charith,Asalanka,Sri Lanka,29/06/1997,ALL-ROUNDER,Capped,50
+173,20,AL3,Rishi,Dhawan,India,19/02/1990,ALL-ROUNDER,Capped,50
+174,20,AL3,George,Garton,England,15/04/1997,ALL-ROUNDER,Capped,50
+175,20,AL3,Daryl,Mitchell,New Zealand,20/05/1991,ALL-ROUNDER,Capped,75
+176,20,AL3,Dwaine,Pretorius,South Africa,29/03/1989,ALL-ROUNDER,Capped,50
+177,20,AL3,Sherfane,Rutherford,West Indies,15/08/1998,ALL-ROUNDER,Capped,100
+178,20,AL3,Daniel,Sams,Australia,27/10/1992,ALL-ROUNDER,Capped,100
+179,20,AL3,Mitchell,Santner,New Zealand,05/02/1992,ALL-ROUNDER,Capped,100
+180,20,AL3,Romario,Shepherd,West Indies,26/11/1994,ALL-ROUNDER,Capped,75
+181,21,WK2,Litton,Das,Bangladesh,13/10/1994,WICKETKEEPER,Capped,50
+182,21,WK2,Niroshan,Dickwella,Sri Lanka,23/06/1993,WICKETKEEPER,Capped,50
+183,21,WK2,Andre,Fletcher,West Indies,28/11/1987,WICKETKEEPER,Capped,50
+184,21,WK2,Rahmanullah,Gurbaz,Afghanistan,28/11/2001,WICKETKEEPER,Capped,50
+185,21,WK2,Shai,Hope,West Indies,10/11/1993,WICKETKEEPER,Capped,50
+186,21,WK2,Heinrich,Klaasen,South Africa,30/07/1991,WICKETKEEPER,Capped,50
+187,21,WK2,Ben,Mcdermott,Australia,12/12/1994,WICKETKEEPER,Capped,50
+188,21,WK2,Kusal,Mendis,Sri Lanka,02/02/1995,WICKETKEEPER,Capped,50
+189,21,WK2,Kusal,Perera,Sri Lanka,17/08/1990,WICKETKEEPER,Capped,50
+190,21,WK2,Joshua,Philippe,Australia,01/06/1997,WICKETKEEPER,Capped,100
+191,21,WK2,Glenn,Phillips,New Zealand,06/12/1996,WICKETKEEPER,Capped,150
+192,21,WK2,Tim,Seifert,New Zealand,14/12/1994,WICKETKEEPER,Capped,50
+193,22,FA3,Jason,Behrendorff,Australia,20/04/1990,BOWLER,Capped,75
+194,22,FA3,Nathan,Ellis,Australia,22/09/1994,BOWLER,Capped,75
+195,22,FA3,Fazalhaq,Farooqi,Afghanistan,22/09/2000,BOWLER,Capped,50
+196,22,FA3,Siddharth,Kaul,India,19/05/1990,BOWLER,Capped,75
+197,22,FA3,Obed,McCoy,West Indies,04/01/1997,BOWLER,Capped,75
+198,22,FA3,Tymal,Mills,England,12/08/1992,BOWLER,Capped,100
+199,22,FA3,Adam,Milne,New Zealand,13/04/1992,BOWLER,Capped,150
+200,22,FA3,Reece,Topley,England,21/02/1994,BOWLER,Capped,75
+201,22,FA3,Andrew,Tye,Australia,12/12/1986,BOWLER,Capped,100
+202,22,FA3,Sandeep,Warrier,India,04/04/1991,BOWLER,Capped,50
+203,23,SP3,Todd,Astle,New Zealand,24/09/1986,BOWLER,Capped,75
+204,23,SP3,Akila,Dhananjaya,Sri Lanka,04/10/1993,BOWLER,Capped,50
+205,23,SP3,Zahir,Khan,Afghanistan,20/12/1998,BOWLER,Capped,50
+206,23,SP3,Keshav,Maharaj,South Africa,07/02/1990,BOWLER,Capped,50
+207,23,SP3,Waqar,Salamkheil,Afghanistan,02/10/2001,BOWLER,Capped,50
+208,23,SP3,Rahul,Sharma,India,30/11/1986,BOWLER,Capped,50
+209,23,SP3,Hayden,Walsh,West Indies,23/04/1992,BOWLER,Capped,50
+210,24,UBA3,Tanmay,Agarwal,India,03/05/1995,BATSMAN,Uncapped,20
+211,24,UBA3,Shivam,Chauhan,India,14/10/1997,BATSMAN,Uncapped,20
+212,24,UBA3,Nikhil,Gangta,India,01/09/1992,BATSMAN,Uncapped,20
+213,24,UBA3,Rohan,Kadam,India,05/07/1994,BATSMAN,Uncapped,20
+214,24,UBA3,Tom,Kohler-Cadmore,England,19/08/1994,BATSMAN,Uncapped,40
+215,24,UBA3,Priyank,Panchal,India,09/04/1990,BATSMAN,Uncapped,20
+216,24,UBA3,Sameer,Rizvi,India,06/12/2003,BATSMAN,Uncapped,20
+217,24,UBA3,Ritwik,Roy Chowdhury,India,20/11/1995,BATSMAN,Uncapped,20
+218,24,UBA3,Subhranshu,Senapati,India,30/12/1996,BATSMAN,Uncapped,20
+219,24,UBA3,Apoorv,Wankhade,India,14/03/1992,BATSMAN,Uncapped,20
+220,25,UAL3,Atharva,Ankolekar,India,26/09/2000,ALL-ROUNDER,Uncapped,20
+221,25,UAL3,Tim,David,Australia,16/03/1996,ALL-ROUNDER,Uncapped,40
+222,25,UAL3,Pravin,Dubey,India,01/07/1993,ALL-ROUNDER,Uncapped,20
+223,25,UAL3,Prerak,Mankad,India,23/04/1994,ALL-ROUNDER,Uncapped,20
+224,25,UAL3,Suyash,Prabhudessai,India,06/12/1997,ALL-ROUNDER,Uncapped,20
+225,25,UAL3,Ramandeep,Singh,India,13/04/1997,ALL-ROUNDER,Uncapped,20
+226,25,UAL3,B. Sai,Sudharsan,India,15/10/2001,ALL-ROUNDER,Uncapped,20
+227,25,UAL3,Atharva,Taide,India,26/04/2000,ALL-ROUNDER,Uncapped,20
+228,25,UAL3,Tanay,Thyagarajan,India,15/11/1995,ALL-ROUNDER,Uncapped,20
+229,26,UWK2,Ankush,Bains,India,16/12/1995,WICKETKEEPER,Uncapped,20
+230,26,UWK2,Prashant,Chopra,India,07/10/1992,WICKETKEEPER,Uncapped,20
+231,26,UWK2,Kedar,Devdhar,India,14/12/1989,WICKETKEEPER,Uncapped,20
+232,26,UWK2,Shreevats,Goswami,India,18/05/1989,WICKETKEEPER,Uncapped,20
+233,26,UWK2,Dhruv,Jurel,India,21/01/2001,WICKETKEEPER,Uncapped,20
+234,26,UWK2,Aryan,Juyal,India,11/11/2001,WICKETKEEPER,Uncapped,20
+235,26,UWK2,Akshdeep,Nath,India,10/05/1993,WICKETKEEPER,Uncapped,20
+236,26,UWK2,Luvnith,Sisodia,India,15/01/2000,WICKETKEEPER,Uncapped,20
+237,26,UWK2,Aditya,Tare,India,07/11/1987,WICKETKEEPER,Uncapped,20
+238,26,UWK2,Upendra Singh,Yadav,India,08/10/1996,WICKETKEEPER,Uncapped,20
+239,27,UFA3,Vaibhav,Arora,India,14/12/1997,BOWLER,Uncapped,20
+240,27,UFA3,Mukesh,Choudhary,India,06/07/1996,BOWLER,Uncapped,20
+241,27,UFA3,Rasikh,Dar,India,05/04/2000,BOWLER,Uncapped,20
+242,27,UFA3,Ben,Dwarshuis,Australia,23/06/1994,BOWLER,Uncapped,30
+243,27,UFA3,Pankaj,Jaiswal,India,20/09/1995,BOWLER,Uncapped,20
+244,27,UFA3,Mohsin,Khan,India,15/07/1998,BOWLER,Uncapped,20
+245,27,UFA3,Lukman Hussain,Meriwala,India,11/12/1991,BOWLER,Uncapped,20
+246,27,UFA3,Chama,Milind,India,04/09/1994,BOWLER,Uncapped,20
+247,27,UFA3,Vyshak,Vijay Kumar,India,31/01/1997,BOWLER,Uncapped,20
+248,27,UFA3,Mayank,Yadav,India,17/06/2002,BOWLER,Uncapped,20
+249,27,UFA3,Zeeshan,Ansari,India,16/12/1999,BOWLER,Uncapped,20
+250,28,USP2,Tejas,Baroka,India,01/02/1996,BOWLER,Uncapped,20
+251,28,USP2,Yuvraj,Chudasama,India,23/11/1995,BOWLER,Uncapped,20
+252,28,USP2,Dharamendrasinh,Jadeja,India,04/08/1990,BOWLER,Uncapped,20
+253,28,USP2,Khrievitso,Kense,India,06/03/2004,BOWLER,Uncapped,20
+254,28,USP2,Prince Balwant,Rai,India,05/05/1999,BOWLER,Uncapped,20
+255,28,USP2,Pardeep,Sahu,India,21/08/1985,BOWLER,Uncapped,20
+256,28,USP2,Jalaj,Saxena,India,15/12/1986,BOWLER,Uncapped,30
+257,28,USP2,Prashant,Solanki,India,22/02/2000,BOWLER,Uncapped,20
+258,28,USP2,Midhun,Sudhesan,India,07/10/1994,BOWLER,Uncapped,20
+259,29,BA4,Martin,Guptill,New Zealand,30/09/1986,BATSMAN,Capped,75
+260,29,BA4,Usman,Khawaja,Australia,18/12/1986,BATSMAN,Capped,150
+261,29,BA4,Brandon,King,West Indies,16/12/1994,BATSMAN,Capped,50
+262,29,BA4,Janneman,Malan,South Africa,18/04/1996,BATSMAN,Capped,50
+263,29,BA4,Bhanuka,Rajapaksa,Sri Lanka,24/10/1991,BATSMAN,Capped,50
+264,29,BA4,Rilee,Rossouw,South Africa,09/10/1989,BATSMAN,Capped,100
+265,29,BA4,Paul,Stirling,Ireland,03/09/1990,BATSMAN,Capped,50
+266,29,BA4,Hanuma,Vihari,India,13/10/1993,BATSMAN,Capped,50
+267,29,BA4,James,Vince,England,14/03/1991,BATSMAN,Capped,200
+268,29,BA4,Hazratullah,Zazai,Afghanistan,23/03/1998,BATSMAN,Capped,50
+269,30,AL4,Fabian,Allen,West Indies,07/05/1995,ALL-ROUNDER,Capped,75
+270,30,AL4,Roston,Chase,West Indies,22/03/1992,ALL-ROUNDER,Capped,100
+271,30,AL4,Ben,Cutting,Australia,30/01/1987,ALL-ROUNDER,Capped,75
+272,30,AL4,Lewis,Gregory,England,24/05/1992,ALL-ROUNDER,Capped,150
+273,30,AL4,Mosies,Henriques,Australia,01/02/1987,ALL-ROUNDER,Capped,100
+274,30,AL4,Akeal,Hosein,West Indies,25/04/1993,ALL-ROUNDER,Capped,50
+275,30,AL4,Karim,Janat,Afghanistan,11/08/1998,ALL-ROUNDER,Capped,50
+276,30,AL4,Scott,Kuggeleijn,New Zealand,03/01/1992,ALL-ROUNDER,Capped,75
+277,30,AL4,Pawan,Negi,India,06/01/1993,ALL-ROUNDER,Capped,50
+278,30,AL4,Gurkeerat,Singh,India,29/06/1990,ALL-ROUNDER,Capped,50
+279,31,FA4,Sean,Abbott,Australia,29/02/1992,BOWLER,Capped,75
+280,31,FA4,Taskin,Ahmed,Bangladesh,03/04/1995,BOWLER,Capped,50
+281,31,FA4,Marchant,de Lange,South Africa,13/10/1990,BOWLER,Capped,200
+282,31,FA4,Alzarri,Joseph,West Indies,20/11/1996,BOWLER,Capped,75
+283,31,FA4,Dhawal,Kulkarni,India,10/12/1988,BOWLER,Capped,75
+284,31,FA4,Saqib,Mahmood,England,25/02/1997,BOWLER,Capped,200
+285,31,FA4,Riley,Meredith,Australia,21/06/1996,BOWLER,Capped,100
+286,31,FA4,Kane,Richardson,Australia,31,RHB,Capped,150
+287,31,FA4,Tim,Southee,New Zealand,11/12/1988,BOWLER,Capped,150
+288,31,FA4,Naveen,Ul Haq,Afghanistan,23/09/1999,BOWLER,Capped,50
+289,32,UBA4,Harpreet,Bhatia,India,11/08/1991,BATSMAN,Uncapped,40
+290,32,UBA4,Rahul,Buddhi,India,20/09/1997,BATSMAN,Uncapped,20
+291,32,UBA4,Sudip,Chatterjee,India,11/11/1991,BATSMAN,Uncapped,20
+292,32,UBA4,Hiten,Dalal,India,25/09/1994,BATSMAN,Uncapped,20
+293,32,UBA4,Abhimanyu,Easwaran,India,06/09/1995,BATSMAN,Uncapped,20
+294,32,UBA4,Laurie,Evans,England,12/10/1987,BATSMAN,Uncapped,40
+295,32,UBA4,Rahul,Gahlaut,India,18/09/1995,BATSMAN,Uncapped,20
+296,32,UBA4,Amandeep,Khare,India,05/08/1997,BATSMAN,Uncapped,20
+297,32,UBA4,Mayank,Rawat,India,04/12/1999,BATSMAN,Uncapped,20
+298,32,UBA4,Dhruv,Shorey,India,06/06/1992,BATSMAN,Uncapped,20
+299,33,UAL4,Ayush,Badoni,India,03/12/1999,ALL-ROUNDER,Uncapped,20
+300,33,UAL4,Aneeshwar,Gautam,India,16/01/2003,ALL-ROUNDER,Uncapped,20
+301,33,UAL4,Benny,Howell,England,05/10/1988,ALL-ROUNDER,Uncapped,40
+302,33,UAL4,Hayden,Kerr,Australia,10/07/1996,ALL-ROUNDER,Uncapped,20
+303,33,UAL4,Saurabh,Kumar,India,01/05/1993,ALL-ROUNDER,Uncapped,20
+304,33,UAL4,Shams,Mulani,India,13/03/1997,ALL-ROUNDER,Uncapped,20
+305,33,UAL4,Dhruv,Patel,India,12/09/1997,ALL-ROUNDER,Uncapped,20
+306,33,UAL4,Atit,Sheth,India,03/02/1996,ALL-ROUNDER,Uncapped,20
+307,33,UAL4,Utkarsh,Singh,India,07/05/1998,ALL-ROUNDER,Uncapped,20
+308,33,UAL4,David,Wiese,Namibia,15/05/1985,ALL-ROUNDER,Associate,50
+309,34,UWK3,Kaif,Ahmad,India,05/05/1997,WICKETKEEPER,Uncapped,20
+310,34,UWK3,Shubhum,Arora,India,26/10/1997,WICKETKEEPER,Uncapped,20
+311,34,UWK3,Baba,Indrajith,India,08/07/1994,WICKETKEEPER,Uncapped,20
+312,34,UWK3,Arun,Karthick,India,15/02/1986,WICKETKEEPER,Uncapped,40
+313,34,UWK3,Eknath,Kerkar,India,10/09/1993,WICKETKEEPER,Uncapped,20
+314,34,UWK3,Kennar,Lewis,West Indies,18/08/1991,WICKETKEEPER,Uncapped,40
+315,34,UWK3,Nikhil,Naik,India,09/11/1994,WICKETKEEPER,Uncapped,20
+316,34,UWK3,Urvil,Patel,India,17/10/1998,WICKETKEEPER,Uncapped,20
+317,34,UWK3,B.R.,Sharath,India,28/09/1996,WICKETKEEPER,Uncapped,20
+318,34,UWK3,K.L.,Shrijith,India,12/08/1996,WICKETKEEPER,Uncapped,20
+319,35,UFA4,Mohit,Avasthi,India,18/11/1992,BOWLER,Uncapped,20
+320,35,UFA4,Sushant,Mishra,India,23/12/2000,BOWLER,Uncapped,20
+321,35,UFA4,Matheesha,Pathirana,Sri Lanka,18/12/2002,BOWLER,Uncapped,20
+322,35,UFA4,G,Periyasamy,India,05/03/1994,BOWLER,Uncapped,20
+323,35,UFA4,M.Harishankar,Reddy,India,02/06/1998,BOWLER,Uncapped,20
+324,35,UFA4,R.,Sambasivam,India,07/03/1993,BOWLER,Uncapped,20
+325,35,UFA4,Aditya,Thakare,India,08/11/1998,BOWLER,Uncapped,20
+326,35,UFA4,Tanveer,Ul Haq,India,03/12/1991,BOWLER,Uncapped,20
+327,35,UFA4,Kuldip,Yadav,India,15/10/1996,BOWLER,Uncapped,20
+328,35,UFA4,Prithviraj,Yarra,India,20/02/1998,BOWLER,Uncapped,20
+329,36,USP3,Satyajeet,Bachhav,India,28/11/1992,BOWLER,Uncapped,20
+330,36,USP3,Chintal,Gandhi,India,25/08/1994,BOWLER,Uncapped,20
+331,36,USP3,Jacob,Lintott,England,22/04/1993,BOWLER,Uncapped,20
+332,36,USP3,Izharulhuq,Naweed,Afghanistan,10/11/2003,BOWLER,Uncapped,20
+333,36,USP3,Tanveer,Sangha,Australia,26/11/2001,BOWLER,Uncapped,20
+334,36,USP3,Manav,Suthar,India,03/08/2002,BOWLER,Uncapped,20
+335,36,USP3,Milind,Tandon,India,29/10/1993,BOWLER,Uncapped,20
+336,36,USP3,Sagar,Udeshi,India,14/10/1986,BOWLER,Uncapped,20
+337,36,USP3,Kushaal,Wadhwani,India,01/11/1996,BOWLER,Uncapped,20
+338,36,USP3,Akshay,Wakhare,India,03/10/1985,BOWLER,Uncapped,20
+339,37,BA5,Darren,Bravo,West Indies,06/02/1989,BATSMAN,Capped,75
+340,37,BA5,Shamrah,Brooks,West Indies,01/10/1988,BATSMAN,Capped,50
+341,37,BA5,Avishka,Fernando,Sri Lanka,05/04/1998,BATSMAN,Capped,50
+342,37,BA5,Zubayr,Hamza,South Africa,19/06/1995,BATSMAN,Capped,50
+343,37,BA5,Pathum,Nissanka,Sri Lanka,18/05/1998,BATSMAN,Capped,50
+344,37,BA5,Kurtis,Patterson,Australia,05/04/1993,BATSMAN,Capped,50
+345,37,BA5,Hashmatullah,Shahidi,Afghanistan,04/11/1994,BATSMAN,Capped,50
+346,37,BA5,Manoj,Tiwary,India,14/11/1985,BATSMAN,Capped,50
+347,38,AL5,Ashton,Agar,Australia,14/10/1993,ALL-ROUNDER,Capped,200
+348,38,AL5,Carlos,Brathwaite,West Indies,18/07/1988,ALL-ROUNDER,Capped,75
+349,38,AL5,Kedar,Jadhav,India,26/03/1985,ALL-ROUNDER,Capped,100
+350,38,AL5,Chamika,Karunaratne,Sri Lanka,29/05/1996,ALL-ROUNDER,Capped,50
+351,38,AL5,Colin,Munro,New Zealand,11/03/1987,ALL-ROUNDER,Capped,150
+352,38,AL5,Gulbadin,Naib,Afghanistan,04/06/1991,ALL-ROUNDER,Capped,50
+353,38,AL5,Keemo,Paul,West Indies,21/02/1998,ALL-ROUNDER,Capped,75
+354,38,AL5,Parvez,Rasool,India,13/02/1989,ALL-ROUNDER,Capped,50
+355,38,AL5,Dasun,Shanaka,Sri Lanka,09/09/1991,ALL-ROUNDER,Capped,50
+356,38,AL5,David,Willey,England,28/02/1990,ALL-ROUNDER,Capped,200
+357,39,FA5,Varun,Aaron,India,29/10/1989,BOWLER,Capped,50
+358,39,FA5,Wesley,Agar,Australia,05/02/1997,BOWLER,Capped,50
+359,39,FA5,Shoriful,Islam,Bangladesh,03/06/2001,BOWLER,Capped,50
+360,39,FA5,Josh,Little,Ireland,01/11/1999,BOWLER,Capped,50
+361,39,FA5,Blessing,Muzarabani,Zimbabwe,02/10/1996,BOWLER,Capped,50
+362,39,FA5,Jayden,Seales,West Indies,10/09/2001,BOWLER,Capped,50
+363,39,FA5,Mohit,Sharma,India,18/09/1988,BOWLER,Capped,50
+364,39,FA5,Barinder,Sran,India,10/12/1992,BOWLER,Capped,50
+365,39,FA5,Billy,Stanlake,Australia,04/11/1994,BOWLER,Capped,75
+366,39,FA5,Neil,Wagner,New Zealand,13/03/86,BOWLER,Capped,50
+367,40,UBA5,Qamran,Iqbal,India,17/10/2001,BATSMAN,Uncapped,20
+368,40,UBA5,Ishank,Jaggi,India,27/01/1989,BATSMAN,Uncapped,20
+369,40,UBA5,Rohan,Kunnummal,India,10/05/1998,BATSMAN,Uncapped,20
+370,40,UBA5,Tanmay,Mishra,India,22/12/1986,BATSMAN,Uncapped,20
+371,40,UBA5,Yash,Nahar,India,10/10/1994,BATSMAN,Uncapped,20
+372,40,UBA5,Shubham Singh,Rohilla,India,10/03/1998,BATSMAN,Uncapped,20
+373,40,UBA5,Alex,Ross,Australia,17/04/1992,BATSMAN,Uncapped,20
+374,40,UBA5,R,Samarth,India,22/01/1993,BATSMAN,Uncapped,20
+375,40,UBA5,Naushad,Shaikh,India,15/10/1991,BATSMAN,Uncapped,20
+376,40,UBA5,Abhijeet,Tomar,India,14/03/1995,BATSMAN,Uncapped,20
+377,41,UAL5,Baba,Aparajith,India,08/07/1994,ALL-ROUNDER,Uncapped,20
+378,41,UAL5,Prayas,Barman,India,25/10/2002,ALL-ROUNDER,Uncapped,20
+379,41,UAL5,Yudhvir,Charak,India,13/09/1997,ALL-ROUNDER,Uncapped,20
+380,41,UAL5,Shubhang,Hegde,India,30/03/2001,ALL-ROUNDER,Uncapped,20
+381,41,UAL5,Roosh,Kalaria,India,16/01/1993,ALL-ROUNDER,Uncapped,20
+382,41,UAL5,Aman,Khan,India,23/11/1996,ALL-ROUNDER,Uncapped,20
+383,41,UAL5,Tanush,Kotian,India,16/10/1998,ALL-ROUNDER,Uncapped,20
+384,41,UAL5,Pradeep,Sangwan,India,05/11/1990,ALL-ROUNDER,Uncapped,20
+385,41,UAL5,Kaushal,Tambe,India,14/10/2002,ALL-ROUNDER,Uncapped,20
+386,41,UAL5,Shivank,Vashisth,India,17/09/1995,ALL-ROUNDER,Uncapped,20
+387,42,UWK4,Rahul,Chandrol,India,13/10/2000,WICKETKEEPER,Uncapped,20
+388,42,UWK4,Harvik,Desai,India,04/10/1999,WICKETKEEPER,Uncapped,20
+389,42,UWK4,Cam,Fletcher,New Zealand,01/03/1993,WICKETKEEPER,Uncapped,20
+390,42,UWK4,Tarang,Gohel,India,17/08/1999,WICKETKEEPER,Uncapped,20
+391,42,UWK4,Fazil,Makaya,India,11/12/1996,WICKETKEEPER,Uncapped,20
+392,42,UWK4,Ryan,Rickelton,South Africa,11/07/1996,WICKETKEEPER,Uncapped,20
+393,42,UWK4,Sandeep Kumar,Tomar,India,23/08/1998,WICKETKEEPER,Uncapped,20
+394,42,UWK4,Siddhesh,Wath,India,03/07/1997,WICKETKEEPER,Uncapped,20
+395,43,UFA5,Stephen,Cheepurupalli,India,03/12/1993,BOWLER,Uncapped,20
+396,43,UFA5,Aniket,Choudhary,India,28/01/1990,BOWLER,Uncapped,20
+397,43,UFA5,Kartikeya,Kak,India,04/10/1996,BOWLER,Uncapped,20
+398,43,UFA5,Ali,Khan,USA,13/12/1990,BOWLER,Associated,40
+399,43,UFA5,Kulwant,Khejroliya,India,13/03/1992,BOWLER,Uncapped,20
+400,43,UFA5,Ronit,More,India,02/02/1992,BOWLER,Uncapped,20
+401,43,UFA5,M,Nidheesh,India,05/09/1991,BOWLER,Uncapped,20
+402,43,UFA5,Babasafi,Pathan,India,19/08/1994,BOWLER,Uncapped,20
+403,43,UFA5,Vidyadhar,Patil,India,05/09/2000,BOWLER,Uncapped,20
+404,43,UFA5,Mukesh Kumar,Singh,India,12/10/1993,BOWLER,Uncapped,20
+405,44,USP4,R.,Alexander,India,10/05/1995,BOWLER,Uncapped,20
+406,44,USP4,Adithya,Ashok,New Zealand,05/09/2002,BOWLER,Uncapped,20
+407,44,USP4,Jasmer,Dhankhar,India,16/10/1998,BOWLER,Uncapped,20
+408,44,USP4,Prerit,Dutta,India,22/09/1998,BOWLER,Uncapped,20
+409,44,USP4,Jon Russ,Jaggesar,West Indies,19/03/1986,BOWLER,Uncapped,20
+410,44,USP4,S.,Kishan Kumar,India,06/02/2000,BOWLER,Uncapped,20
+411,44,USP4,Kevin,Koththigoda,Sri Lanka,04/10/1998,BOWLER,Uncapped,20
+412,44,USP4,Swaraj,Wable,India,16/12/1997,BOWLER,Uncapped,20
+413,45,AL6,Curtis,Campher,Ireland,20/04/1999,ALL-ROUNDER,Capped,50
+414,45,AL6,Colin,De Grandhomme,New Zealand,22/07/1986,ALL-ROUNDER,Capped,100
+415,45,AL6,James,Faulkner,Australia,29/04/1990,ALL-ROUNDER,Capped,100
+416,45,AL6,Craig,Overton,England,10/04/1994,ALL-ROUNDER,Capped,200
+417,45,AL6,Wayne,Parnell,South Africa,30/07/1989,ALL-ROUNDER,Capped,50
+418,45,AL6,Samit,Patel,England,30/11/1984,ALL-ROUNDER,Capped,50
+419,45,AL6,Thisara,Perera,Sri Lanka,03/04/1989,ALL-ROUNDER,Capped,50
+420,45,AL6,Darcy,Short,Australia,09/08/1990,ALL-ROUNDER,Capped,100
+421,45,AL6,Murali,Vijay,India,01/04/1984,ALL-ROUNDER,Capped,50
+422,45,AL6,Jack,Wildermuth,Australia,01/09/1993,ALL-ROUNDER,Capped,50
+423,46,FA6,Hamish,Bennett,New Zealand,22/02/1987,BOWLER,Capped,50
+424,46,FA6,Daryn,Dupavillon,South Africa,15/07/1994,BOWLER,Capped,50
+425,46,FA6,Fidel,Edwards,West Indies,06/02/1982,BOWLER,Capped,50
+426,46,FA6,Hamid,Hassan,Afghanistan,01/06/1987,BOWLER,Capped,50
+427,46,FA6,Lahiru,Kumara,Sri Lanka,13/02/1997,BOWLER,Capped,50
+428,46,FA6,Joel,Paris,Australia,11/12/1992,BOWLER,Capped,50
+429,46,FA6,S.,Sreesanth,India,06/02/1983,BOWLER,Capped,50
+430,46,FA6,Oshane,Thomas,West Indies,18/02/1997,BOWLER,Capped,50
+431,46,FA6,Blair,Tickner,New Zealand,13/10/1993,BOWLER,Capped,50
+432,46,FA6,Isuru,Udana,Sri Lanka,17/02/1988,BOWLER,Capped,50
+433,47,UBA6,Donavon,Ferreira,South Africa,21/07/1998,BATSMAN,Uncapped,20
+434,47,UBA6,Ramesh,Kumar,India,01/01/1999,BATSMAN,Uncapped,20
+435,47,UBA6,Bhupen,Lalwani,India,07/04/1999,BATSMAN,Uncapped,20
+436,47,UBA6,Henan,Malik,India,25/03/1997,BATSMAN,Uncapped,20
+437,47,UBA6,Pukhraj,Mann,India,07/06/2001,BATSMAN,Uncapped,20
+438,47,UBA6,Shashwat,Rawat,India,06/04/2001,BATSMAN,Uncapped,20
+439,47,UBA6,Pratham,Singh,India,31/08/1992,BATSMAN,Uncapped,20
+440,47,UBA6,Jake,Weatherald,Australia,04/11/1994,BATSMAN,Uncapped,20
+441,48,UAL6,Writtick,Chatterjee,India,28/09/1992,ALL-ROUNDER,Uncapped,20
+442,48,UAL6,Gerald,Coetzee,South Africa,02/10/2000,ALL-ROUNDER,Uncapped,20
+443,48,UAL6,Akshay,Karnewar,India,12/10/1992,ALL-ROUNDER,Uncapped,20
+444,48,UAL6,Sumit,Kumar,India,12/12/1995,ALL-ROUNDER,Uncapped,20
+445,48,UAL6,Abid,Mushtaq,India,17/01/1997,ALL-ROUNDER,Uncapped,20
+446,48,UAL6,Lone,Muzaffar,India,05/09/1997,ALL-ROUNDER,Uncapped,20
+447,48,UAL6,Ninad,Rathva,India,10/03/1999,ALL-ROUNDER,Uncapped,20
+448,48,UAL6,Shoun,Roger,India,16/10/2002,ALL-ROUNDER,Uncapped,20
+449,48,UAL6,Hrithik,Shokeen,India,14/08/2000,ALL-ROUNDER,Uncapped,20
+450,48,UAL6,Shashank,Singh,India,21/11/1991,ALL-ROUNDER,Uncapped,20
+451,49,UFA6,Jaideep,Bhambhu,India,19/03/1999,BOWLER,Uncapped,20
+452,49,UFA6,Nandre,Burger,South Africa,11/08/1995,BOWLER,Uncapped,20
+453,49,UFA6,Matt,Kelly,Australia,07/12/1994,BOWLER,Uncapped,30
+454,49,UFA6,V,Koushik,India,19/09/1992,BOWLER,Uncapped,20
+455,49,UFA6,Akash,Madhwal,India,25/11/1993,BOWLER,Uncapped,20
+456,49,UFA6,Amit,Mishra,India,11/11/1981,BOWLER,Uncapped,20
+457,49,UFA6,Anuj,Raj,India,01/11/2000,BOWLER,Uncapped,20
+458,49,UFA6,Abhijeet,Saket,India,03/08/1995,BOWLER,Uncapped,20
+459,49,UFA6,Rahul,Shukla,India,28/08/1990,BOWLER,Uncapped,20
+460,49,UFA6,Nuwan,Thushara,Sri Lanka,06/08/1994,BOWLER,Uncapped,20
+461,50,AL7,Mark,Adair,Ireland,27/03/1996,ALL-ROUNDER,Capped,50
+462,50,AL7,Hilton,Cartwright,Australia,14/02/1992,ALL-ROUNDER,Capped,50
+463,50,AL7,Gareth,Delany,Ireland,28/04/1997,ALL-ROUNDER,Capped,50
+464,50,AL7,Danushka,Gunathilaka,Sri Lanka,17/03/1991,ALL-ROUNDER,Capped,50
+465,50,AL7,Anaru,Kitchen,New Zealand,21/02/1984,ALL-ROUNDER,Capped,50
+466,50,AL7,Dhananjaya,Lakshan,Sri Lanka,05/10/1998,ALL-ROUNDER,Capped,50
+467,50,AL7,Sisanda,Magala,South Africa,07/01/1991,ALL-ROUNDER,Capped,50
+468,50,AL7,Kyle,Mayers,West Indies,08/09/1992,ALL-ROUNDER,Capped,50
+469,50,AL7,Andile,Phehlukwayo,South Africa,03/03/1996,ALL-ROUNDER,Capped,50
+470,50,AL7,Seekkuge,Prasanna,Sri Lanka,27/06/1985,ALL-ROUNDER,Capped,50
+471,50,AL7,Raymon,Reifer,West Indies,11/05/1991,ALL-ROUNDER,Capped,50
+472,51,UAL7,Amit,Ali,India,28/10/2002,ALL-ROUNDER,Uncapped,20
+473,51,UAL7,Chaitanya,Bishnoi,India,25/08/1994,ALL-ROUNDER,Uncapped,20
+474,51,UAL7,Mayank,Dagar,India,11/11/1996,ALL-ROUNDER,Uncapped,20
+475,51,UAL7,Migael,Pretorius,South Africa,24/03/1995,ALL-ROUNDER,Uncapped,20
+476,51,UAL7,Karan,Sharma,India,31/10/1998,ALL-ROUNDER,Uncapped,20
+477,51,UAL7,Shivam,Sharma,India,09/09/1993,ALL-ROUNDER,Uncapped,20
+478,51,UAL7,Pratyush,Singh,India,04/09/1994,ALL-ROUNDER,Uncapped,20
+479,51,UAL7,Sanvir,Singh,India,12/10/1996,ALL-ROUNDER,Uncapped,20
+480,51,UAL7,Dhrushant,Soni,India,09/10/1995,ALL-ROUNDER,Uncapped,20
+481,51,UAL7,M,Venkatesh,India,12/05/2000,ALL-ROUNDER,Uncapped,20
+482,52,UFA7,Bandaru,Ayyappa,India,27/10/1992,BOWLER,Uncapped,20
+483,52,UFA7,Gurnoor Singh,Brar,India,25/05/2000,BOWLER,Uncapped,20
+484,52,UFA7,Akash,Choudhary,India,28/11/1999,BOWLER,Uncapped,20
+485,52,UFA7,Baltej,Dhanda,India,04/11/1990,BOWLER,Uncapped,20
+486,52,UFA7,Saurabh,Dubey,India,23/01/1998,BOWLER,Uncapped,20
+487,52,UFA7,Mohit,Jangra,India,27/09/1999,BOWLER,Uncapped,20
+488,52,UFA7,Aaqib,Khan,India,25/12/2003,BOWLER,Uncapped,20
+489,52,UFA7,Ruben,Trumpelmann,Namibia,01/02/1998,BOWLER,Associate,20
+490,52,UFA7,Brad,Wheal,Scotland,28/08/1996,BOWLER,Associate,50
+491,52,UFA7,Lalit,Yadav,India,17/12/1995,BOWLER,Uncapped,20
+492,53,UAL8,Aquib,Dar,India,04/11/1996,ALL-ROUNDER,Uncapped,20
+493,53,UAL8,Chirag,Gandhi,India,18/06/1990,ALL-ROUNDER,Uncapped,20
+494,53,UAL8,Chris,Green,Australia,01/10/1993,ALL-ROUNDER,Uncapped,40
+495,53,UAL8,Sijomon,Joseph,India,28/09/1997,ALL-ROUNDER,Uncapped,20
+496,53,UAL8,Anirudha,Joshi,India,07/11/1987,ALL-ROUNDER,Uncapped,20
+497,53,UAL8,Mohd. Arshad,Khan,India,20/12/1997,ALL-ROUNDER,Uncapped,20
+498,53,UAL8,Ansh,Patel,India,19/02/2002,ALL-ROUNDER,Uncapped,20
+499,53,UAL8,Shubham,Sharma,India,26/03/1997,ALL-ROUNDER,Uncapped,20
+500,53,UAL8,Shubham,Singh,India,05/01/1997,ALL-ROUNDER,Uncapped,20
+501,53,UAL8,K.Bhagath,Varma,India,21/09/1998,ALL-ROUNDER,Uncapped,20
+502,54,UFA8,Arpit,Guleria,India,26/04/1997,BOWLER,Uncapped,20
+503,54,UFA8,Vipul,Krishna,India,09/02/2001,BOWLER,Uncapped,20
+504,54,UFA8,Safvan,Patel,India,03/10/1998,BOWLER,Uncapped,20
+505,54,UFA8,Chinntla,Readdi,India,29/09/2000,BOWLER,Uncapped,20
+506,54,UFA8,Manish,Reddy,India,07/19/1999,BOWLER,Uncapped,20
+507,54,UFA8,Ashok,Sharma,India,17/06/2002,BOWLER,Uncapped,20
+508,54,UFA8,Ravi,Sharma,India,14/10/1996,BOWLER,Uncapped,20
+509,54,UFA8,Shubham,Singh,India,06/12/1998,BOWLER,Uncapped,20
+510,55,UAL9,Corbin,Bosch,South Africa,10/09/1994,ALL-ROUNDER,Uncapped,20
+511,55,UAL9,Nathan,McAndrew,Australia,14/07/1993,ALL-ROUNDER,Uncapped,20
+512,55,UAL9,Diwesh,Pathania,India,22/06/1989,ALL-ROUNDER,Uncapped,20
+513,55,UAL9,Shubham,Ranjane,India,26/03/1994,ALL-ROUNDER,Uncapped,20
+514,55,UAL9,Tom,Rogers,Australia,03/03/1994,ALL-ROUNDER,Uncapped,20
+515,55,UAL9,Johannes,Smit,Namibia,10/11/1995,ALL-ROUNDER,Associate,20
+516,55,UAL9,Sagar,Trivedi,India,20/10/1991,ALL-ROUNDER,Uncapped,20
+517,55,UAL9,Harsh,Tyagi,India,23/12/1999,ALL-ROUNDER,Uncapped,20
+518,55,UAL9,R.,Vivek,India,10/06/1991,ALL-ROUNDER,Uncapped,20
+519,55,UAL9,R.Sonu,Yadav,India,11/11/1999,ALL-ROUNDER,Uncapped,20
+520,56,UFA9,V.,Athisayaraj,India,06/06/1992,BOWLER,Uncapped,20
+521,56,UFA9,Ottneil,Baartman,South Africa,18/03/1993,BOWLER,Uncapped,20
+522,56,UFA9,M.B.,Darshan,India,19/01/1996,BOWLER,Uncapped,20
+523,56,UFA9,V.,Gowtham,India,09/07/2002,BOWLER,Uncapped,20
+524,56,UFA9,Khwezi,Gumede,South Africa,19/06/1999,BOWLER,Uncapped,20
+525,56,UFA9,Liam,Guthrie,Australia,09/04/1997,BOWLER,Uncapped,20
+526,56,UFA9,Liam,Hatcher,Australia,17/09/1996,BOWLER,Uncapped,20
+527,57,UAL10,Jay,Bista,India,23/12/1995,ALL-ROUNDER,Uncapped,20
+528,57,UAL10,Saurav,Chauhan,India,27/05/2000,ALL-ROUNDER,Uncapped,20
+529,57,UAL10,Tajinder,Dhillon,India,25/05/1992,ALL-ROUNDER,Uncapped,20
+530,57,UAL10,Dikshanshu,Negi,India,05/10/1990,ALL-ROUNDER,Uncapped,20
+531,57,UAL10,Abhishek,Raut,India,03/03/1987,ALL-ROUNDER,Uncapped,20
+532,57,UAL10,K.V.,Sasikanth,India,17/07/1995,ALL-ROUNDER,Uncapped,20
+533,57,UAL10,Bharat,Sharma,India,15/11/1995,ALL-ROUNDER,Uncapped,20
+534,57,UAL10,Shivam,Sharma,India,14/11/1995,ALL-ROUNDER,Uncapped,20
+535,57,UAL10,Arjun,Tendulkar,India,24/09/1999,ALL-ROUNDER,Uncapped,20
+536,57,UAL10,Amit,Yadav,India,10/10/1989,ALL-ROUNDER,Uncapped,20
+537,58,UAL11,Manoj,Bhandage,India,05/10/1998,ALL-ROUNDER,Uncapped,20
+538,58,UAL11,Arun,Chaprana,India,05/01/1994,ALL-ROUNDER,Uncapped,20
+539,58,UAL11,Ajay Dev,Goud,India,15/02/2000,ALL-ROUNDER,Uncapped,20
+540,58,UAL11,Divyang,Hingankar,India,14/10/1993,ALL-ROUNDER,Uncapped,20
+541,58,UAL11,Azim,Kazi,India,14/10/1993,ALL-ROUNDER,Uncapped,20
+542,58,UAL11,Sujit,Nayak,India,23/06/1989,ALL-ROUNDER,Uncapped,20
+543,58,UAL11,Parth,Sahani,India,09/03/1993,ALL-ROUNDER,Uncapped,20
+544,58,UAL11,Ashutosh,Sharma,India,15/09/1998,ALL-ROUNDER,Uncapped,20
+545,58,UAL11,Vivek,Sharma,India,30/10/1999,ALL-ROUNDER,Uncapped,20
+546,58,UAL11,Kumar Kartikeya,Singh,India,26/12/1997,ALL-ROUNDER,Uncapped,20
+547,59,UAL12,Ravi,Chauhan,India,17/09/1993,ALL-ROUNDER,Uncapped,20
+548,59,UAL12,Shubham,Garhwal,India,14/05/1995,ALL-ROUNDER,Uncapped,20
+549,59,UAL12,Shafiqullah,Ghaffari,Afghanistan,08/10/2001,ALL-ROUNDER,Uncapped,20
+550,59,UAL12,M.,Mohammed,India,03/12/1991,ALL-ROUNDER,Uncapped,20
+551,59,UAL12,Pulkit,Narang,India,18/06/1994,ALL-ROUNDER,Uncapped,20
+552,59,UAL12,Pradosh,Paul,India,21/12/2000,ALL-ROUNDER,Uncapped,20
+553,59,UAL12,Pushpendra Singh,Rathore,India,14/02/2002,ALL-ROUNDER,Uncapped,20
+554,59,UAL12,Jason,Sangha,Australia,08/09/1999,ALL-ROUNDER,Uncapped,20
+555,59,UAL12,Purnank,Tyagi,India,20/01/2001,ALL-ROUNDER,Uncapped,20
+556,59,UAL12,Samarth,Vyas,India,28/11/1995,ALL-ROUNDER,Uncapped,20
+557,60,UAL13,Duan,Jansen,South Africa,01/05/2000,ALL-ROUNDER,Uncapped,20
+558,60,UAL13,Dev,Lakra,India,27/01/2003,ALL-ROUNDER,Uncapped,20
+559,60,UAL13,Ajay,Mandal,India,25/02/1996,ALL-ROUNDER,Uncapped,20
+560,60,UAL13,Lakhan,Raja,India,15/10/1994,ALL-ROUNDER,Uncapped,20
+561,60,UAL13,Girinath,Reddy,India,08/10/1998,ALL-ROUNDER,Uncapped,20
+562,60,UAL13,Siddhant,Sharma,India,11/12/1996,ALL-ROUNDER,Uncapped,20
+563,60,UAL13,Matthew,Short,Australia,08/11/1995,ALL-ROUNDER,Uncapped,20
+564,60,UAL13,Anunay,Singh,India,03/01/1993,ALL-ROUNDER,Uncapped,20
+565,60,UAL13,Saurin,Thakar,India,04/10/1998,ALL-ROUNDER,Uncapped,20
+566,60,UAL13,Nyeem,Young,West Indies,22/09/2000,ALL-ROUNDER,Uncapped,20
+567,61,UAL14,Yuvraj,Chaudhary,India,06/10/2001,ALL-ROUNDER,Uncapped,20
+568,61,UAL14,Khizar,Dafedar,India,10/10/1997,ALL-ROUNDER,Uncapped,20
+569,61,UAL14,Sahil,Dhiwan,India,03/07/1997,ALL-ROUNDER,Uncapped,20
+570,61,UAL14,Arjit,Gupta,India,12/09/1989,ALL-ROUNDER,Uncapped,20
+571,61,UAL14,Mickil,Jaiswal,India,10/05/1998,ALL-ROUNDER,Uncapped,20
+572,61,UAL14,Ryan,John,West Indies,25/09/1997,ALL-ROUNDER,Uncapped,20
+573,61,UAL14,J.,Kousik,India,23/05/1995,ALL-ROUNDER,Uncapped,20
+574,61,UAL14,Jitender,Pal,India,20/12/1999,ALL-ROUNDER,Uncapped,20
+575,61,UAL14,Jonty,Sidhu,India,09/12/1997,ALL-ROUNDER,Uncapped,20
+576,61,UAL14,Yashovardhan,Singh,India,21/08/2002,ALL-ROUNDER,Uncapped,20
+577,61,UAL14,Beyers,Swanepoel,South Africa,06/05/1998,ALL-ROUNDER,Associate,20
+578,61,UAL14,Pranshu,Vijayran,India,18/11/1995,ALL-ROUNDER,Uncapped,20
+579,62,UAL15,Ishan,Afridi,India,15/10/2002,ALL-ROUNDER,Uncapped,20
+580,62,UAL15,Mohammed,Afridi,India,18/10/1998,ALL-ROUNDER,Uncapped,20
+581,62,UAL15,Prerit,Agrawal,India,11/04/2001,ALL-ROUNDER,Uncapped,20
+582,62,UAL15,Aidan,Cahill,Australia,20/03/2003,ALL-ROUNDER,Uncapped,20
+583,62,UAL15,Mark,Deyal,West Indies,07/04/1993,ALL-ROUNDER,Uncapped,20
+584,62,UAL15,Nidhish,Rajagopal,India,30/01/2000,ALL-ROUNDER,Uncapped,20
+585,62,UAL15,Bavanaka,Sandeep,India,25/04/1992,ALL-ROUNDER,Uncapped,20
+586,62,UAL15,Safyaan,Sharif,Scotland,24/05/1991,ALL-ROUNDER,Associate,20
+587,62,UAL15,Henry,Shipley,New Zealand,10/05/1996,ALL-ROUNDER,Uncapped,20
+588,62,UAL15,Maxwell,Swaminathan,India,18/01/1999,ALL-ROUNDER,Uncapped,20
+589,62,UAL15,Johan,Van Dyk,South Africa,23/01/1994,ALL-ROUNDER,Uncapped,20
+590,62,UAL15,Dunith,Wellalage,Sri Lanka,09/01/2003,ALL-ROUNDER,Uncapped,20
